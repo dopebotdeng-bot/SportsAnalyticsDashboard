@@ -1,0 +1,19 @@
+polymarket:
+  api_key: ""
+
+kalshi:
+  api_key: ""
+  api_secret: ""
+
+telegram:
+  bot_token: ""
+  chat_id: ""
+
+strategies:
+  baseline:
+    yes_threshold: 0.65
+    no_threshold: 0.35
+
+trading:
+  initial_balance: 10000
+  position_size: 100
